@@ -1,0 +1,24 @@
+{
+  "capabilities": {
+    "image": true,
+    "loadSession": true,
+    "mcpHttp": true,
+    "resume": true,
+    "close": true,
+    "configOptions": false
+  },
+  "responses": {
+    "session/prompt": [
+      {
+        "script": "emit thought '读取玩法文档…'; emit tool_call read; delay 200; emit message '已产出 4 张数值表'; end_turn"
+      },
+      {
+        "script": "permission '覆盖已签署的产出'; emit message '等待确认后继续'; end_turn"
+      }
+    ]
+  },
+  "faults": {
+    "crashOn": "",
+    "errorCodeOn": {}
+  }
+}

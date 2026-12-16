@@ -1,0 +1,24 @@
+# Go
+bin/
+*.test
+*.out
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# 本地构建产物（wails build 输出，待桌面壳接入）
+build/bin/
+
+# 编辑器/系统
+.DS_Store
+*.swp
+dist/
+.tmpbuild/
+
+# 第三方参考仓库与本地工具配置
+tools/
+.zcode/
+.commandcode/
+game/.godot/
